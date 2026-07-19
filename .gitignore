@@ -1,0 +1,27 @@
+# Local virtual environments
+suicide_env/
+venv/
+.venv/
+env/
+
+# IDE files and caches
+.idea/
+.vscode/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Large ML Weights, Checkpoints, and Model files (>100MB or binary)
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.keras
+*.pkl
+*.zip
+*.tar.gz
+
+# Data files
+*.csv
+*.xlsx
